@@ -139,5 +139,16 @@ This approach involves performing all tasks directly on the cluster, using an in
 
 ## Datasets
 - Some datasets were already downloaded and are available here:
-
+```
+datathon25
+├── data
+│   └── datasets
+│       ├── TCGA
+│       │   ├── aggregated_mutation_calls
+│       │   └── copy_numbers
+│       └── TRACERx
+│           ├── expression
+│           ├── metastasis
+│           └── primary
+```
 - You can download additional datasets or ask us to help you with download. Always ask if your dataset is above 5GB.
