@@ -13,8 +13,7 @@
 **Start by logging in the cluster and updating the password:**
 
 
-In order to change the password of the datathon accounts the end users
-should log on to tails.cs.ucl.ac.uk 
+In order to change the password of the datathon accounts the end users should log on to tails.cs.ucl.ac.uk:
 
 `ssh <USERNAME>@tails.cs.ucl.ac.uk`
 
@@ -53,6 +52,8 @@ Please use datathon accounts and not any of your previous cluster accounts for t
 
 
 ## Instructions for Using the HPCC Cluster in the Hackathon
+
+For introduction to the cluster [click here](https://github.com/McGranahanLab/datathon25/blob/main/instructions/cluster_induction_slides.pdf)
 
 The computing cluster is optimised for running finalised code efficiently, rather than for prototyping and data exploration. However, interactive sessions are available for users who wish to develop and test their code directly on the cluster. Below, we outline two recommended workflows:
 
