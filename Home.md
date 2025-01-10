@@ -1,5 +1,12 @@
 # Welcome to the datathon25 wiki!
-[[TOC]]
+
+- [Welcome to the datathon25 wiki!](#welcome-to-the-datathon25-wiki-)
+  * [Getting started](#getting-started)
+  * [Instructions for Using the HPCC Cluster in the Hackathon](#instructions-for-using-the-hpcc-cluster-in-the-hackathon)
+    + [Develop Locally, Test and Execute Using the Cluster](#develop-locally--test-and-execute-using-the-cluster)
+    + [Develop, Test, and Execute Using Interactive Sessions](#develop--test--and-execute-using-interactive-sessions)
+  * [Datasets](#datasets)
+
 ## Getting started
 
 
