@@ -107,7 +107,7 @@ This approach involves performing all tasks directly on the cluster, using an in
 * Request a long-duration session (e.g., 8 hours) with appropriate resources:
 `qrsh -l tmem=14G,h_vmem=14G,h_rt=08:00:00`
 2. Set Up Tunneling for VS Code:
-* Follow [these instructions] to configure tunnels for using your local VS Code to connect to the cluster. Only VS Code is supported for this setup.
+* Follow [these instructions](https://github.com/McGranahanLab/datathon25/wiki/VS-code-tunneling) to configure tunnels for using your local VS Code to connect to the cluster. Only VS Code is supported for this setup.
 * Once connected, edit and run your code directly on the cluster.
 3. Develop, Test, and Benchmark:
 * Develop and test your code using the provided interactive session.
