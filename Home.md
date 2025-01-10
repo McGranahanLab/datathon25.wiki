@@ -1,4 +1,4 @@
-# Welcome to the datathon25 wiki!
+# Welcome to the CRUK City of London Centre Datathon 2025 wiki!
 
 - [Welcome to the datathon25 wiki!](#welcome-to-the-datathon25-wiki-)
   * [Getting started](#getting-started)
