@@ -91,10 +91,14 @@ Copy the dataset from the cluster to your laptop, for example by using scp:
 6. Submit the Final Job:
 * Based on your test results, determine the necessary memory, CPU, and runtime.
 * Submit your final job to the scheduler
+
 **Advantages:**
+
 * No need for constant connection to the cluster.
 * Faster development and debugging on your local machine.
+
 **Disadvantages:**
+
 * Requires syncing code between local and remote machines.
 * Ensuring consistency between local and cluster environments may be challenging (**but we will help with any issues!**).
 
@@ -117,10 +121,14 @@ This approach involves performing all tasks directly on the cluster, using an in
 4. Submit the Final Job:
 * Based on your test results, determine the necessary memory, CPU, and runtime.
 * Submit your final job to the scheduler
+
 **Advantages:**
+
 * No need to sync code between local and remote systems.
 * Ensures consistency in environments and software versions.
+
 **Disadvantages:**
+
 * Requires a stable and constant connection to the cluster.
 * Commands might take longer due to cluster resource allocation.
 * Additional tunneling setup is needed for using VS Code.
@@ -129,5 +137,6 @@ This approach involves performing all tasks directly on the cluster, using an in
 
 
 ## Datasets
-- Some data sets are available here: (show directories)
-- You can download additional datasets or ask us to help you. Always ask if your dataset is above 5GB.
+- Some datasets were already downloaded and are available here:
+
+- You can download additional datasets or ask us to help you with download. Always ask if your dataset is above 5GB.
