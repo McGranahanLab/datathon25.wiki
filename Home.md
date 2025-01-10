@@ -1,37 +1,124 @@
-Welcome to the datathon25 wiki!
+# Welcome to the datathon25 wiki!
+[[TOC]]
+## Getting started
 
-1. Cluster log in
 
-Log in and change the password:
+**Start by logging in the cluster and updating the password:**
+
 
 In order to change the password of the datathon accounts the end users
-should log on to tails.cs.ucl.ac.uk and run the command
-passwd
+should log on to tails.cs.ucl.ac.uk 
 
-they will be prompted for their old password followed by the new
-password twice.
+`ssh <USERNAME>@tails.cs.ucl.ac.uk`
 
-They should then log on to one of the login nodes and run the command
+e.g.
 
-/share/apps/changepassword/change-password
+`ssh dthon1@tails.cs.ucl.ac.uk`
 
-They will be prompted for their old password (meaning the original
-password, not the new one they have just set on tails) twice. Followed
-by the new password twice.
+and run the command
 
-The changes will take some time to propagate, but we can force the
-change through if the account is needed immediately.
+`passwd`
 
-The datathon accounts are not limited to using just gamble as a logon
-node.  They can use any of the node, and it may be better to direct
-them to an emptier node like pryor.
+you will be prompted for your old password followed by the new password twice.
 
-The datathon accounts will automatically submit to the datathon
-project.  If anyone wants to use their own account for datathon work I
-will need to add their account to the datathon project and  they will
-need to manually specify that project with the scheduler directive
+**You should then log on to one of the login nodes**
 
-#$ -P dthonprj25
+if within UCL network:
 
-2. HPCC cluster
-3. Datasets
+`ssh <USERNAME>@tails.cs.ucl.ac.uk`
+
+outside UCL network:
+
+```
+ssh -J <USERNAME>@tails.cs.ucl.ac.uk
+<USERNAME>@tails.cs.ucl.ac.uk
+```
+
+ and run the command
+
+`/share/apps/changepassword/change-password`
+
+You will be prompted for the old password (meaning the original password, not the new one you have just set on `tails`) twice. This will be followed by the request for the new password twice.
+
+Please do this as soon as possible, as changes will take some time to propagate
+
+Please use datathon accounts and not any of your previous cluster accounts for the datathon related work.
+
+
+## Instructions for Using the HPCC Cluster in the Hackathon
+
+The computing cluster is optimised for running finalised code efficiently, rather than for prototyping and data exploration. However, interactive sessions are available for users who wish to develop and test their code directly on the cluster. Below, we outline two recommended workflows:
+
+### Develop Locally, Test and Execute Using the Cluster
+This approach allows you to work on your code locally on your laptop and use the cluster for testing and running your finalised code.
+**Steps:**
+1. Set Up a Git Repository:
+* Go to [GitHub.com](http://github.com) and create a new GitHub repository following [these instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository): 
+* On the cluster, navigate to your datathon folder:
+`cd /SAN/colcc/datathon25/teams/team0`
+* Create a new Git repository:
+`git init`
+* Add a remote origin to your repository
+`git remote add origin <your-repo-URL>`
+* Clone the repository onto your laptop via the command line in your preferred directory:
+`git clone <your-repo-URL>`
+This creates a local copy of your repository where you can develop your code.
+2. Download and Prepare Data Locally:
+Copy the dataset from the cluster to your laptop, for example by using scp:
+`scp <USERNAME>@gamble.cs.ucl.ac.uk:/path/to/dataset /path/to/local/folder`
+* If the dataset is large, use a small subset for development.
+3. Develop and Test Locally:
+* Use your preferred tools (e.g., Python, R, Jupyter Notebook) to develop and prototype your code.
+* Run and debug your code on the small subset of data locally.
+4. Sync Local Changes to the Cluster:
+* Push your changes to the remote repository:
+`git add .`
+`git commit -m "Add local changes"`
+`git push`
+* On the cluster, pull the changes into your repository:
+`git pull`
+5. Test and Benchmark on the Cluster:
+* Use an interactive session to test your code:
+`qrsh -l tmem=14G,h_vmem=14G,h_rt=01:00:00`
+* Run your code on a small subset of data to estimate its performance and resource requirements.
+6. Submit the Final Job:
+* Based on your test results, determine the necessary memory, CPU, and runtime.
+* Submit your final job to the scheduler
+**Advantages:**
+* No need for constant connection to the cluster.
+* Faster development and debugging on your local machine.
+**Disadvantages:**
+* Requires syncing code between local and remote machines.
+* Ensuring consistency between local and cluster environments may be challenging (**but we will help with any issues!**).
+
+### Develop, Test, and Execute Using Interactive Sessions
+
+This approach involves performing all tasks directly on the cluster, using an interactive session.
+
+**Steps:**
+1. Request an Interactive Session:
+* Request a long-duration session (e.g., 8 hours) with appropriate resources:
+`qrsh -l tmem=14G,h_vmem=14G,h_rt=08:00:00`
+2. Set Up Tunneling for VS Code:
+* Follow [these instructions] to configure tunnels for using your local VS Code to connect to the cluster. Only VS Code is supported for this setup.
+* Once connected, edit and run your code directly on the cluster.
+3. Develop, Test, and Benchmark:
+* Develop and test your code using the provided interactive session.
+* Benchmark your code using real or small datasets available on the cluster.
+4. Submit the Final Job:
+* Based on your test results, determine the necessary memory, CPU, and runtime.
+* Submit your final job to the scheduler
+**Advantages:**
+* No need to sync code between local and remote systems.
+* Ensures consistency in environments and software versions.
+**Disadvantages:**
+* Requires a stable and constant connection to the cluster.
+* Commands might take longer due to cluster resource allocation.
+* Additional tunneling setup is needed for using VS Code.
+
+
+
+
+## Datasets
+- Some data sets are available here: (show directories)
+- You can download additional datasets or ask us to help you. Always ask if your dataset is above 5GB.
