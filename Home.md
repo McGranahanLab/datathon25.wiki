@@ -31,13 +31,12 @@ you will be prompted for your old password followed by the new password twice.
 
 if within UCL network:
 
-`ssh <USERNAME>@tails.cs.ucl.ac.uk`
+`ssh <USERNAME>@gamble.cs.ucl.ac.uk`
 
 outside UCL network:
 
 ```
-ssh -J <USERNAME>@tails.cs.ucl.ac.uk
-<USERNAME>@tails.cs.ucl.ac.uk
+ssh -J <USERNAME>@tails.cs.ucl.ac.uk <USERNAME>@gamble.cs.ucl.ac.uk
 ```
 
  and run the command
@@ -72,8 +71,13 @@ This approach allows you to work on your code locally on your laptop and use the
 `git clone <your-repo-URL>`
 This creates a local copy of your repository where you can develop your code.
 2. Download and Prepare Data Locally:
-Copy the dataset from the cluster to your laptop, for example by using scp:
+Copy the dataset from the cluster to your laptop, for example by using rsync or scp:
+
+`rsync -avh <USERNAME>@gamble.cs.ucl.ac.uk:/path/to/dataset /path/to/local/folder`
+
 `scp <USERNAME>@gamble.cs.ucl.ac.uk:/path/to/dataset /path/to/local/folder`
+
+
 * If the dataset is large, use a small subset for development.
 3. Develop and Test Locally:
 * Use your preferred tools (e.g., Python, R, Jupyter Notebook) to develop and prototype your code.
