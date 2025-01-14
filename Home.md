@@ -49,6 +49,9 @@ Please do this as soon as possible, as changes will take some time to propagate
 
 Please use datathon accounts and not any of your previous cluster accounts for the datathon related work.
 
+If you use your previous account, remember to add the following directive to each job submission script:
+
+`#$ -P dthonprj25`
 
 ## Instructions for Using the HPCC Cluster in the Hackathon
 
