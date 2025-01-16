@@ -171,11 +171,10 @@ You can list available versions with:
 ls /share/apps/source_files/python/
 
 ```
-2. To install new modules, use --user flag. This will install the module in your home directory (/home/<USERNAME>/.local/lib/python3.<XX>/site-packages)
+2. To install new modules, use --user flag. This will install the module in your home directory (/home/USERNAME/.local/lib/python3.XX/site-packages)
 ```
 pip3 install --user cptac
-```
-If you need a version manager, please use pyenv
+
 
 ### R
 1. Source the desired version of R with:
@@ -190,3 +189,30 @@ ls /share/apps/source_files/R/
 
 `install.packages("package_name", lib = Sys.getenv("R_LIBS_USER"))`
 
+### Ven, Conda, Singularity
+```
+1. Venv:
+Python Virtual Environment
+Create the virtual environment:
+`python –m venv <virtual-environment-name>`
+
+Activate the virtual environment:
+`source <virtual-environment-name>/bin/activate`
+Deactivate the virtual environment:
+`deactivate`
+
+2. Conda. 
+We strongly suggest to use venv. 
+However, conda is also available, but it might not work well. To use conda, source it:
+```
+source /share/apps/anaconda3-2022-5/bin/activate
+```
+Follow conda tutorial to create environments:
+https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
+
+3. Singularity
+Singularity can be used to handle both Docker and Singularity images - Docker is not available. 
+Singularity can accessed with:
+`singularity`
+E.g.
+`singularity shell my_image.sif`
