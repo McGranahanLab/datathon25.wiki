@@ -147,10 +147,11 @@ This approach involves performing all tasks directly on the cluster, using an in
 
 
 ## Datasets
-- Some datasets were already downloaded and are available at /SAN/colcc/datathon25/data/datasets
-3CA: Curated Cancer Cell Atlas: https://www.weizmann.ac.il/sites/3CA/
-TRACERx: https://www.nature.com/collections/haffgaicaf
-TCGA: aggreagted mutation calls (https://www.synapse.org/Synapse:syn7214402/wiki/405297); copy number profiles (https://github.com/VanLoo-lab/ascat/tree/master/ReleasedData/TCGA_SNP6_hg19)
+Some datasets were already downloaded and are available at /SAN/colcc/datathon25/data/datasets
+* 3CA: Curated Cancer Cell Atlas: https://www.weizmann.ac.il/sites/3CA/
+* TRACERx: https://www.nature.com/collections/haffgaicaf
+* TCGA: aggreagted mutation calls (https://www.synapse.org/Synapse:syn7214402/wiki/405297); copy number profiles (https://github.com/VanLoo-lab/ascat/tree/master/ReleasedData/TCGA_SNP6_hg19)
+* [CPTAC](https://proteomics.cancer.gov/programs/cptac) data is available via [python API](https://github.com/PayneLab/cptac/tree/master). To use it, [follow this instructions](accessing-cptac)
 ```
 datathon25
 ├── data
@@ -168,21 +169,13 @@ datathon25
 README files contain information about the data source.
 
 - You can download additional datasets or ask us to help you with download. Always ask if your dataset is above 5GB.
-- For additional TCGA data, please create a manifest file at (GDC portal )[https://portal.gdc.cancer.gov/analysis_page?app=Downloads] and share it with us
-- [CPTAC](https://proteomics.cancer.gov/programs/cptac) data is available via [python API](https://github.com/PayneLab/cptac/tree/master). To use it, install cptac module:
+- For additional TCGA data, please create a manifest file at [GDC portal](https://portal.gdc.cancer.gov/analysis_page?app=Downloads) and share it with us if you need help with downloading.
 
-Source python:
-```
-source /share/apps/source_files/python/python-3.10.0.source
-```
-Install python module with --user flag:
-```
-pip3 install --user cptac
-```
+## Accessing CPTAC
 
-Follow official cptac module tutorials at https://github.com/PayneLab/CPTAC?tab=readme-ov-file#tutorials
+To access CPTAC data you can use python cptac module. Datasets accessed via this API are downloaded automatically and can be exported for use with other applications (e.g. R).
 
-Datasets accessed via this API are downloaded to your home directory which has 50GB limit. To avoid this limitation, you can create a virtual environment first, in your datathon directory:
+To install the module, navigate to your team directory:
 
 `cd  /SAN/colcc/datathon25/teams/team`
 
@@ -196,6 +189,10 @@ Activate the virtual environment:
 
 Install cptac:
 `pip3 install cptac`
+
+Follow official cptac module tutorials at https://github.com/PayneLab/CPTAC?tab=readme-ov-file#tutorials
+
+
 
 
 ## Using Python and R
