@@ -161,19 +161,34 @@ datathon25
 │           └── primary
 ```
 - You can download additional datasets or ask us to help you with download. Always ask if your dataset is above 5GB.
-- (CPTAC)[https://proteomics.cancer.gov/programs/cptac] data is available via `python API`[https://github.com/PayneLab/cptac/tree/master]. To use it, install cptac module:
+- [CPTAC](https://proteomics.cancer.gov/programs/cptac) data is available via [python API](https://github.com/PayneLab/cptac/tree/master). To use it, install cptac module:
 
 Source python:
 ```
 source /share/apps/source_files/python/python-3.10.0.source
 ```
 Install python module with --user flag:
-
 ```
 pip3 install --user cptac
 ```
 
 Follow official cptac module tutorials at https://github.com/PayneLab/CPTAC?tab=readme-ov-file#tutorials
+
+Datasets accessed via this API are downloaded to your home directory which has 50GB limit. To avoid this limitation, you can create a virtual environment first, in your datathon directory:
+
+`cd  /SAN/colcc/datathon25/teams/team`
+
+Create the virtual environment:
+
+`python –m venv <virtual-environment-name>`
+
+Activate the virtual environment:
+
+`source <virtual-environment-name>/bin/activate`
+
+Install cptac:
+`pip3 install cptac`
+
 
 ## Using Python and R
 ### Python
