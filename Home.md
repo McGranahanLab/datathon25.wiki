@@ -8,6 +8,7 @@
   * [Datasets](#datasets)
   * [Using Python and R](#using-python-and-r)
   * [Using Virtual Environments and Images](#using-virtual-environments-and-images)
+  * [Submitting jobs](#submitting-jobs)
 
 ## Getting started
 
