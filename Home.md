@@ -161,6 +161,7 @@ datathon25
 │           └── primary
 ```
 - You can download additional datasets or ask us to help you with download. Always ask if your dataset is above 5GB.
+- For additional TCGA data, please create a manifest file at (GDC portal )[https://portal.gdc.cancer.gov/analysis_page?app=Downloads] and share it with us
 - [CPTAC](https://proteomics.cancer.gov/programs/cptac) data is available via [python API](https://github.com/PayneLab/cptac/tree/master). To use it, install cptac module:
 
 Source python:
