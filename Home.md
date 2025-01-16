@@ -6,6 +6,8 @@
     + [Develop Locally, Test and Execute Using the Cluster](#develop-locally--test-and-execute-using-the-cluster)
     + [Develop, Test, and Execute Using Interactive Sessions](#develop--test--and-execute-using-interactive-sessions)
   * [Datasets](#datasets)
+  * [Using Python and R](#using-python-and-r)
+  * [Using Virtual Environments and Images](#using-virtual-environments-and-images)
 
 ## Getting started
 
@@ -159,8 +161,21 @@ datathon25
 │           └── primary
 ```
 - You can download additional datasets or ask us to help you with download. Always ask if your dataset is above 5GB.
+- (CPTAC)[https://proteomics.cancer.gov/programs/cptac] data is available via `python API`[https://github.com/PayneLab/cptac/tree/master]. To use it, install cptac module:
 
-## Using Python or R
+Source python:
+```
+source /share/apps/source_files/python/python-3.10.0.source
+```
+Install python module with --user flag:
+
+```
+pip3 install --user cptac
+```
+
+Follow official cptac module tutorials at https://github.com/PayneLab/CPTAC?tab=readme-ov-file#tutorials
+
+## Using Python and R
 ### Python
 1. Source the desired version of python with:
 ```
@@ -169,48 +184,55 @@ source /share/apps/source_files/python/python-3.10.0.source
 You can list available versions with:
 ```
 ls /share/apps/source_files/python/
-
 ```
 2. To install new modules, use --user flag. This will install the module in your home directory (/home/USERNAME/.local/lib/python3.XX/site-packages)
-```
-pip3 install --user cptac
+
+
+`pip3 install --user cptac`
 
 
 ### R
+
 1. Source the desired version of R with:
-```
-source /share/apps/source_files/R/R-4.3.2.source
-```
+
+`source /share/apps/source_files/R/R-4.3.2.source`
+
 You can list available versions with:
-```
-ls /share/apps/source_files/R/
-```
+
+`ls /share/apps/source_files/R/`
+
 2. To install the libraries
 
 `install.packages("package_name", lib = Sys.getenv("R_LIBS_USER"))`
 
-### Ven, Conda, Singularity
-```
+## Using Virtual Environments and Images
+
 1. Venv:
-Python Virtual Environment
+
 Create the virtual environment:
+
 `python –m venv <virtual-environment-name>`
 
 Activate the virtual environment:
+
 `source <virtual-environment-name>/bin/activate`
+
 Deactivate the virtual environment:
+
 `deactivate`
 
-2. Conda. 
+2. Conda
+
 We strongly suggest to use venv. 
 However, conda is also available, but it might not work well. To use conda, source it:
-```
-source /share/apps/anaconda3-2022-5/bin/activate
-```
+
+`source /share/apps/anaconda3-2022-5/bin/activate`
+
 Follow conda tutorial to create environments:
 https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
 
 3. Singularity
+
 Singularity can be used to handle both Docker and Singularity images - Docker is not available. 
 Singularity can accessed with:
 `singularity`
