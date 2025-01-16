@@ -147,11 +147,15 @@ This approach involves performing all tasks directly on the cluster, using an in
 
 
 ## Datasets
-- Some datasets were already downloaded and are available here:
+- Some datasets were already downloaded and are available at /SAN/colcc/datathon25/data/datasets
+3CA: Curated Cancer Cell Atlas: https://www.weizmann.ac.il/sites/3CA/
+TRACERx: https://www.nature.com/collections/haffgaicaf
+TCGA: aggreagted mutation calls (https://www.synapse.org/Synapse:syn7214402/wiki/405297); copy number profiles (https://github.com/VanLoo-lab/ascat/tree/master/ReleasedData/TCGA_SNP6_hg19)
 ```
 datathon25
 ├── data
 │   └── datasets
+|       ├── 3CA
 │       ├── TCGA
 │       │   ├── aggregated_mutation_calls
 │       │   └── copy_numbers
