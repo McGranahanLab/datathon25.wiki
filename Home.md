@@ -159,3 +159,34 @@ datathon25
 │           └── primary
 ```
 - You can download additional datasets or ask us to help you with download. Always ask if your dataset is above 5GB.
+
+## Using Python or R
+### Python
+1. Source the desired version of python with:
+```
+source /share/apps/source_files/python/python-3.10.0.source
+```
+You can list available versions with:
+```
+ls /share/apps/source_files/python/
+
+```
+2. To install new modules, use --user flag. This will install the module in your home directory (/home/<USERNAME>/.local/lib/python3.<XX>/site-packages)
+```
+pip3 install --user cptac
+```
+If you need a version manager, please use pyenv
+
+### R
+1. Source the desired version of R with:
+```
+source /share/apps/source_files/R/R-4.3.2.source
+```
+You can list available versions with:
+```
+ls /share/apps/source_files/R/
+```
+2. To install the libraries
+
+`install.packages("package_name", lib = Sys.getenv("R_LIBS_USER"))`
+
