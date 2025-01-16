@@ -255,6 +255,9 @@ https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environme
 
 Singularity can be used to handle both Docker and Singularity images - Docker is not available. 
 Singularity can accessed with:
+
 `singularity`
+
 E.g.
+
 `singularity shell my_image.sif`
