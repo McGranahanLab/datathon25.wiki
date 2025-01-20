@@ -59,7 +59,10 @@ If you use your previous account, remember to add the following directive to eac
 
 ## Rocket chat
 To log in to the Rocket Chat, please look for an email from www-ironside@cs.ucl.ac.uk.
-The server URL is: https://rc.cs.ucl.ac.uk/
+
+The server URL is: 
+
+https://rc.cs.ucl.ac.uk/
 
 
 ## Instructions for Using the HPCC Cluster in the Hackathon
