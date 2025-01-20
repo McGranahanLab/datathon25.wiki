@@ -2,6 +2,7 @@
 
 - [Welcome to the datathon25 wiki!](#welcome-to-the-datathon25-wiki-)
   * [Getting started](#getting-started)
+  * [Rocket chat](#rocket-chat)
   * [Instructions for Using the HPCC Cluster in the Hackathon](#instructions-for-using-the-hpcc-cluster-in-the-hackathon)
     + [Develop Locally, Test and Execute Using the Cluster](#develop-locally--test-and-execute-using-the-cluster)
     + [Develop, Test, and Execute Using Interactive Sessions](#develop--test--and-execute-using-interactive-sessions)
@@ -55,6 +56,11 @@ Please use datathon accounts and not any of your previous cluster accounts for t
 If you use your previous account, remember to add the following directive to each job submission script:
 
 `#$ -P dthonprj25`
+
+## Rocket chat
+To log in to the Rocket Chat, please look for an email from www-ironside@cs.ucl.ac.uk.
+The server URL is: https://rc.cs.ucl.ac.uk/
+
 
 ## Instructions for Using the HPCC Cluster in the Hackathon
 
